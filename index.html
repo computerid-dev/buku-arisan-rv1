@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2e7a50">
+  <meta name="description" content="Pencatat arisan banyak kelompok, data tersimpan lokal di perangkat">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Buku Arisan">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Buku Arisan</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.png" alt="Logo Buku Arisan" class="logo">
+    <div class="grow">
+      <h1 id="shopName">Buku Arisan</h1>
+      <p>Catatan arisan beberapa kelompok</p>
+    </div>
+    <button id="installBtn" class="btn sm alt" hidden>Pasang</button>
+  </header>
+
+  <div id="iosHint" class="hint" hidden>
+    <span>Untuk memasang di iPhone: buka lewat Safari, tekan tombol Bagikan, lalu pilih Tambah ke Layar Utama.</span>
+    <button id="iosHintClose" class="btn sm alt">Tutup</button>
+  </div>
+
+  <main id="view"></main>
+
+  <nav class="nav" id="nav">
+    <button data-tab="home" class="on">Kelompok</button>
+    <button data-tab="members">Anggota</button>
+    <button data-tab="schedule">Jadwal</button>
+    <button data-tab="bills">Tagih<span id="billCount" class="badge" hidden>0</span></button>
+    <button data-tab="more">Lainnya</button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="zip.js"></script>
+  <script src="store.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+  <script src="pwa.js"></script>
+</body>
+</html>
